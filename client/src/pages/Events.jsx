@@ -320,7 +320,7 @@ const upcomingFlights = [
         <div>
           <div className="upcoming-section-header">
             <h2 className="upcoming-title">Upcoming Operations & Events</h2>
-            {loading && <span style={{ color: "var(--text-muted)", fontSize: "0.875rem" }}>Syncing live missions...</span>}
+            
           </div>
 
           <div className="upcoming-grid">
