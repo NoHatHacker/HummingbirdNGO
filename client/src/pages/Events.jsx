@@ -155,6 +155,8 @@ const upcomingFlights = [
     }
   };
 
+  const featuredEvent = events[0] || fallbackEvents[0];
+  const displayEvents = events.length > 0 ? events : fallbackEvents;
   const toggleShowAll = () => {
     setShowAll(!showAll);
     if (!showAll) {
@@ -270,6 +272,9 @@ const upcomingFlights = [
         </div>
 
         <div>
+          
+
+        <div>
           <div className="upcoming-section-header">
             <h2 className="upcoming-title">Past Flights</h2>
             <button className="filter-select-btn">
@@ -278,9 +283,9 @@ const upcomingFlights = [
           </div>
 
           <div className={`event-carousel ${showAll ? "expanded" : ""}`}>
-      
-      
-
+     
+     
+     
       <div className="events-grid">
         {currentEvents.map(event => (
           <div key={event.id} className="event-card">
@@ -350,6 +355,7 @@ const upcomingFlights = [
         </div>
       </div>
     </div>
+  </div>
   );
 }
 
