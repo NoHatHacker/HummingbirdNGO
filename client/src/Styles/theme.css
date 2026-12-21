@@ -1,0 +1,74 @@
+
+/* LIGHT THEME */
+
+[data-theme="light"] {
+
+  --color-primary: #6366F1;
+  --color-secondary: #A78BFA;
+  --color-accent: #F59E0B;
+
+  --color-background: #FFFFFF;
+  --color-surface: #F8FAFC;
+  --color-surface-hover: #F1F5F9;
+
+  --color-text: #1E293B;
+  --color-text-muted: #64748B;
+
+  --color-border: #E2E8F0;
+
+}
+
+
+/* DARK THEME */
+
+[data-theme="dark"] {
+
+  --color-primary: #818CF8;
+  --color-secondary: #A78BFA;
+  --color-accent: #FBBF24;
+
+  --color-background: #0F172A;
+  --color-surface: #1E293B;
+  --color-surface-hover: #334155;
+
+  --color-text: #F8FAFC;
+  --color-text-muted: #94A3B8;
+
+  --color-border: #334155;
+
+}
+h1{
+  font-family: var(--font-title);
+}
+
+h2{
+  font-family: var(--font-title);
+}
+
+h3{
+  font-family: var(--font-primary);
+}
+
+h4{
+  font-family: var(--font-secondary);
+}
+
+p{
+  font-family: var(--font-body);
+}
+
+label{
+  font-family: var(--font-highlight);
+}
+
+span{
+  font-family: var(--font-body);
+}
+
+button{
+    font-family: var(--font-highlight);
+}
+
+input{
+    font-family: var(--font-highlight);
+}

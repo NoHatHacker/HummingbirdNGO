@@ -6,6 +6,7 @@
 }
 
 .teamSecTitle {
+  font-family: var(--font-title);
   font-size: 2rem;
   font-weight: 800;
   color: var(--text-main);
@@ -14,6 +15,7 @@
 }
 
 .teamSecSubtitle {
+  font-family: var(--font-body);
   font-size: 0.95rem;
   color: var(--text-muted);
   transform: translateY(20%);
@@ -193,6 +195,7 @@
 }
 
 .eventSecTitle {
+  font-family: var(--font-title);
   font-size: 2rem;
   font-weight: 800;
   color: var(--text-main);
@@ -201,6 +204,7 @@
 }
 
 .eventSecSubtitle {
+  font-family: var(--font-body);
   font-size: 0.95rem;
   color: var(--text-muted);
   transform: translateY(20%);
@@ -214,6 +218,7 @@
     left: 40%;
 }
 .eveName{
+  font-family: var(--font-secondary);
     position: absolute;
     left: 0;
     top: 0;
@@ -223,6 +228,7 @@
     
 }
 .eveDate{
+  font-family: var(--font-highlight);
     position: absolute;
     left: 0;
     top: 20%;
@@ -232,6 +238,7 @@
     
 }
 .eveInfo{
+  font-family: var(--font-body);
     position: absolute;
     left: 0;
     top: 40%;

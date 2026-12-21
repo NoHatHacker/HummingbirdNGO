@@ -31,6 +31,7 @@
 }
 
 .hero-title {
+  font-family: var(--font-title);
   font-size: 3.8rem;
   font-weight: 800;
   line-height: 1.15;
@@ -46,6 +47,7 @@
 }
 
 .hero-description {
+  font-family: var(--font-body);
   font-size: 1.1rem;
   color: var(--text-muted);
   line-height: 1.7;
@@ -60,6 +62,7 @@
 }
 
 .btn-primary-flight {
+  font-family: var(--font-highlight);
   background: linear-gradient(135deg, #00c4df, #0284c7);
   color: #ffffff;
   font-size: 1rem;
@@ -79,6 +82,7 @@
 }
 
 .btn-secondary-report {
+  font-family: var(--font-highlight);
   background: transparent;
   color: var(--text-muted);
   font-size: 0.95rem;

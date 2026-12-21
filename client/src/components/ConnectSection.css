@@ -84,6 +84,7 @@
 }
 
 .btn-send-message {
+  font-family: var(--font-highlight);
   background-color: #061523;
   color: #ffffff;
   font-size: 1rem;

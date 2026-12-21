@@ -11,6 +11,7 @@
 }
 
 .navbar-container {
+  font-family: var(--font-title);
   display: flex;
   align-items: center;
   justify-content: space-between;

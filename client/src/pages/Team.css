@@ -24,6 +24,7 @@
 }
 
 .team-title {
+  font-family: var(--font-title);
   font-size: 3.6rem;
   font-weight: 800;
   line-height: 1.15;
@@ -118,6 +119,7 @@
 }
 
 .vis-name {
+  font-family: var(--font-secondary);
   font-size: 1.3rem;
   font-weight: 800;
   color: var(--text-main);
@@ -125,6 +127,7 @@
 }
 
 .vis-role {
+  font-family: var(--font-highlight);
   font-size: 0.82rem;
   font-weight: 700;
   color: #0284c7;
@@ -132,6 +135,7 @@
 }
 
 .vis-bio {
+  font-family: var(--font-body);
   font-size: 0.88rem;
   color: var(--text-muted);
   line-height: 1.6;

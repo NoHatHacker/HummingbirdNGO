@@ -28,6 +28,7 @@
 }
 
 .stats-view-all {
+  font-family: var(--font-highlight);
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--primary);
@@ -137,6 +138,7 @@
 }
 
 .campaign-days {
+  font-family: var(--font-body);
   color: var(--text-light);
   font-weight: 500;
 }

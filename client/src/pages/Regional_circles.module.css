@@ -24,6 +24,7 @@
 }
 
 .teamTitle {
+  font-family: var(--font-title);
   font-size: 3.6rem;
   font-weight: 800;
   line-height: 1.15;
@@ -38,6 +39,7 @@
 }
 
 .teamDesc {
+  font-family: var(--font-body);
   font-size: 1.05rem;
   color: var(--text-muted);
   line-height: 1.7;
@@ -51,6 +53,7 @@
 }
 
 .teamSecTitle {
+  font-family: var(--font-primary);
   font-size: 2rem;
   font-weight: 800;
   color: var(--text-main);
@@ -58,11 +61,13 @@
 }
 
 .teamSecSubtitle {
+  font-family: var(--font-body);
   font-size: 0.95rem;
   color: var(--text-muted);
 }
 
 .teamSecBadge {
+  font-family: var(--font-highlight);
   background: #ffffff;
   border: 1px solid var(--border-color);
   padding: 6px 16px;
@@ -134,6 +139,7 @@
 }
 
 .visName {
+  font-family: var(--font-secondary);
   font-size: 1.3rem;
   font-weight: 800;
   color: var(--text-main);
@@ -188,6 +194,7 @@
   }
 
 .Name1 {
+  font-family: var(--font-secondary);
   width: 50%;  
   font-size: 1rem;
   font-weight: 800;
@@ -196,6 +203,7 @@
   transform: translateX(10vw) translateY(-10vh);
 }
 .Role1 {
+  font-family: var(--font-highlight);
   width: 50%;  
   font-size: 0.82rem;
   font-weight: 700;
@@ -230,6 +238,7 @@
   }
 
 .Name2 {
+  font-family: var(--font-secondary);
   width: 50%;  
   font-size: 1rem;
   font-weight: 800;
@@ -238,6 +247,7 @@
   transform: translateX(10vw) translateY(-10vh);
 }
 .Role2 {
+  font-family: var(--font-highlight);
   width: 50%;  
   font-size: 0.82rem;
   font-weight: 700;
@@ -302,6 +312,7 @@
     color: white;
 }
 .chiefRole{
+  font-family: var(--font-title);
     position: absolute;
     padding: 8px 16px;
     font-weight: bold;
@@ -313,6 +324,7 @@
     border-radius: 0 var(--radius-md) 0 var(--radius-md);
 }
 .chiefName{
+  font-family: var(--font-primary);
     left: 0;
     position: absolute;
     font-size: 1.5rem;
@@ -321,6 +333,7 @@
     
 }
 .chiefAge{
+  font-family: var(--font-secondary);
     left: 0;
     margin-left: 5%;
     position: absolute;
@@ -329,6 +342,7 @@
     color: var(--text-muted);
 }
 .chiefServingSince{
+  font-family: var(--font-secondary);
     left: 0;
     margin-left: 5%;
     position: absolute;
@@ -337,6 +351,7 @@
     color: var(--text-muted);
 }
 .chiefAchievements{
+  font-family: var(--font-secondary);
     left: 0;
     position: absolute;
     font-size: 1.2rem;
@@ -344,10 +359,12 @@
     color: var(--text-main);
 }
     .achievementList{
+  font-family: var(--font-body);
         font-size: 1.2rem;
         transform: translateX(25%); 
     }
 .chiefQualifications{
+  font-family: var(--font-secondary);
     left: 0;
     position: absolute;
     font-size: 1.2rem;
@@ -355,6 +372,7 @@
     color: var(--text-main);
 }
     .qualificationList{
+  font-family: var(--font-body);
         font-size: 1.2rem;
         transform: translateX(25%);
     }
