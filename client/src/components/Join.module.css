@@ -3,7 +3,7 @@
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(240, 249, 255, 0.9));
   border-radius: var(--radius-lg);
   padding: 48px;
-  max-width: 780px;
+  max-width: 900px;
   margin: 0 auto;
   border: 1px solid var(--border-color);
   box-shadow: var(--shadow-md);
@@ -97,6 +97,7 @@
 }
 
 .name {
+  font-family: var(--font-highlight);
     position: absolute;
     top: 15%;
     left: 5%;
@@ -105,6 +106,8 @@
     padding: 10px;
     border-radius: 12px;
     z-index: 999;
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
 }
 .number {
     position: absolute;
@@ -114,6 +117,8 @@
     width: 40%;
     padding: 10px;
     border-radius: 12px;
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
 }
 .email {
     position: absolute;
@@ -122,7 +127,9 @@
     height: 7%;
     width: 60%;
     padding: 10px;
-    border-radius: 12px;
+    border-radius: 10px;
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
 }
 .branchTitle{
     position: absolute;
@@ -131,71 +138,80 @@
     font-size: 1.3rem;
     font-weight: 600;
 }
-
-.RND{
+  .branch{
     position: absolute;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
     top: 50%;
     left: 7%;
     z-index: 999;
+  }
+
+.RND{
+    top: 50%;
+    left: 7%;
+    z-index: 999;
+    border: none;
 }
   .RND:hover .text{
-    background-color: #00c4df;
-    border: #02a7bd 1px solid;
+    background-color: var(--color-secondary);
+    border: var(--color-secondary) 1px solid;
     cursor: pointer;
+    transform: translate(-1px, -2px);
   }
   .RND input:checked + .text{
-    background-color: #003fdf;
-    border: #022c96 1px solid;
+    background-color: var(--color-primary);
     cursor: pointer;
     color: white;
   }
   
 .Tech{
-    position: absolute;
     top: 50%;
     left: 35%;
     z-index: 999;
 }
   .Tech:hover .text{
-    background-color: #00c4df;
-    border: #02a7bd 1px solid;
+    background-color: var(--color-secondary);
+    border: var(--color-secondary) 1px solid;
     cursor: pointer;
+    transform: translate(-1px, -2px);
   }
   .Tech input:checked + .text{
-    background-color: #003fdf;
-    border: #022c96 1px solid;
+    background-color: var(--color-primary);
+    border: var(--color-primary) 1px solid;
     cursor: pointer;
     color: white;
   }
 .PR{
-    position: absolute;
     top: 50%;
     left: 46%;
 }
   .PR:hover .text{
-    background-color: #00c4df;
-    border: #02a7bd 1px solid;
+    background-color: var(--color-secondary);
+    border: var(--color-secondary) 1px solid;
     cursor: pointer;
+    transform: translate(-1px, -2px);
   }
   .PR input:checked + .text{
-    background-color: #003fdf;
-    border: #022c96 1px solid;
+    background-color: var(--color-primary);
+    border: var(--color-primary) 1px solid;
     cursor: pointer;
     color: white;
   }
 .Volunteer{
-    position: absolute;
     top: 50%;
     left: 65%;
 }
   .Volunteer:hover .text{
-    background-color: #00c4df;
-    border: #02a7bd 1px solid;
+    background-color: var(--color-secondary);
+    border: var(--color-secondary) 1px solid;
     cursor: pointer;
+    transform: translate(-1px, -2px);
   }
   .Volunteer input:checked + .text{
-    background-color: #003fdf;
-    border: #022c96 1px solid;
+    background-color: var(--color-primary);
+    border: var(--color-primary) 1px solid;
     cursor: pointer;
     color: white;
   }
@@ -203,10 +219,10 @@
         appearance: none;
     }
     .text{
-        border: grey 1px solid;
         padding: 5px 15px;
         border-radius: 10px;
         background-color: white;
+        box-shadow: var(--shadow-sm);
     }
 
 .RegionTitle{
@@ -216,51 +232,51 @@
     font-size: 1.3rem;
     font-weight: 600;
 }
-    .Guwahati{
+.region{
     position: absolute;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
     top: 70%;
     left: 7%;
-    }
+    z-index: 999;
+  }
+    
       .Guwahati:hover .text{
-    background-color: #00c4df;
-    border: #02a7bd 1px solid;
+    background-color: var(--color-secondary);
+    border: var(--color-secondary) 1px solid;
     cursor: pointer;
+    transform: translate(-1px, -2px);
   }
   .Guwahati input:checked + .text{
-    background-color: #003fdf;
-    border: #022c96 1px solid;
+    background-color: var(--color-primary);
+    border: var(--color-primary) 1px solid;
     cursor: pointer;
     color: white;
   }
-    .Barpeta{
-        position: absolute;
-        top: 70%;
-        left: 23%;
-    }
+    
       .Barpeta:hover .text{
-    background-color: #00c4df;
-    border: #02a7bd 1px solid;
+    background-color: var(--color-secondary);
+    border: var(--color-secondary) 1px solid;
     cursor: pointer;
+    transform: translate(-1px, -2px);
   }
   .Barpeta input:checked + .text{
-    background-color: #003fdf;
-    border: #022c96 1px solid;
+    background-color: var(--color-primary);
+    border: var(--color-primary) 1px solid;
     cursor: pointer;
     color: white;
   }
-    .BarpetaRoad{
-        position: absolute;
-        top: 70%;
-        left: 37%;
-    }
+    
       .BarpetaRoad:hover .text{
-    background-color: #00c4df;
-    border: #02a7bd 1px solid;
+    background-color: var(--color-secondary);
+    border: var(--color-secondary) 1px solid;
     cursor: pointer;
+    transform: translate(-1px, -2px);
   }
   .BarpetaRoad input:checked + .text{
-    background-color: #003fdf;
-    border: #022c96 1px solid;
+    background-color: var(--color-primary);
+    border: var(--color-primary) 1px solid;
     cursor: pointer;
     color: white;
   }

@@ -11,9 +11,6 @@ function Hero() {
     <section className="hero-section">
       <div className="container hero-grid">
         <div className="hero-left">
-          <div className="hero-pill">
-            <span>💧 Global Impact Overview</span>
-          </div>
 
           <h1 className="hero-title">
             Wings That <span className="highlight-italic">Never Rest</span>

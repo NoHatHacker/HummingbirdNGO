@@ -29,12 +29,12 @@ function Navbar() {
         </nav>
 
         <div className="navbar-actions">
+          <Link to="/join">
+            <button className="btn-join">Join</button>
+          </Link>
           <Link to="/contact">
             <button className="btn-donate">Donate Now</button>
-          </Link>
-          <div className="user-avatar-btn" title="Profile / Portal">
-            👤
-          </div>
+          </Link>  
         </div>
       </div>
     </header>

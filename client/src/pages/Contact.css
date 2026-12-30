@@ -299,12 +299,14 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 21px;
+  font-family: var(--font-secondary);
 }
 
 .form-field {
   display: flex;
   flex-direction: column;
   gap: 9px;
+  font-family: var(--font-secondary);
 }
 
 .form-field label {
@@ -398,6 +400,7 @@
   font: inherit;
   font-size: 0.94rem;
   font-weight: 650;
+  font-family: var(--font-highlight);
 
   cursor: pointer;
 

@@ -437,12 +437,14 @@
   .cont1{
     display: inline-block;
     width: 40%;
-    font-size: 3rem;
+    font-size: 3.5rem;
+    font-weight: 600;
     transform: translateX(20%);
   }
   .cont2{
     width: 60%;
     font-size: 3rem;
+    font-style: italic;
     transform: translateX(13%);
   }
   .cont3{
@@ -450,19 +452,17 @@
     font-size: 1.1rem;
     transform: translateX(14%) translateY(10%);
   }
-  .imgContent button{
+  .hero-join{
+    font-size: 1.3rem;
+    padding: 12px 23px;
+    border-radius: 30px;
+    transform: translateX(32%) translateY(100%);
+  }
+  .hero-join:active{
     font-size: 1.3rem;
     padding: 12px 20px;
-    border-radius: 12px;
-    transform: translateX(32%) translateY(150%);
-    background-color: #5dceff
-  }
-  .imgContent button:active{
-    font-size: 1.3rem;
-    padding: 8px 16px;
-    border-radius: 12px;
-    transform: translateX(32%) translateY(150%);
-    background-color: #1dbbff
+    border-radius: 20px;
+    transform: translateX(33%) translateY(155%);
   }
 .HeroContent{
   width: 90%;
@@ -501,8 +501,8 @@
     }
 
 .event-carousel {
-  max-width: 1200px;
-  max-height: 75vh;
+  max-width: 1400px;
+  max-height: 79vh;
   margin: 0 auto;
   padding: 30px;
   background-color: #f8f9fa;
@@ -544,7 +544,6 @@
 .show-all-button {
   transform: translateX(275%) translateY(-275%);
   padding: 12px 25px;
-  background: linear-gradient(135deg, #3498db, #8e44ad);
   color: white;
   border: none;
   border-radius: 30px;
@@ -557,11 +556,9 @@
 
 .show-all-button:hover {
   transform: translateX(275%) translateY(-290%);
-  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
 }
 
 .show-all-button.active {
-  background: linear-gradient(135deg, #27ae60, #2ecc71);
   transform: translateX(330%) translateY(50%);
 }   
   .show-all-button.hide {
@@ -572,37 +569,40 @@
   }
 
 .events-grid {
+  width: 100%;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
   gap: 25px;
   margin-bottom: 30px;
 }
 
 .event-card {
   background: white;
-  height: 28vh;
+  width: 100%;
+  height: 30vh;
   border-radius: 10px;
   overflow: hidden;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
-  transition: all 0.3s ease;
+  transition: all 0.3s ease-out;
   display: flex;
   flex-direction: column;
 }
+  .holder{
+    transition: all 0.3s ease-in-out;
+  }
 
 .event-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
 }
+  .event-card:hover .holder {
+    transform: translateY(-20%);
+  }
 
 .event-image {
-  height: 180px;
-  background: linear-gradient(135deg, #3498db, #8e44ad);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  font-size: 2.5rem;
-  font-weight: bold;
+  height: 160px;
+
+  overflow: hidden;
 }
 
 .event-details {
@@ -659,7 +659,6 @@
 
 .nav-button {
   padding: 12px 25px;
-  background: linear-gradient(135deg, #3498db, #8e44ad);
   color: white;
   border: none;
   border-radius: 30px;

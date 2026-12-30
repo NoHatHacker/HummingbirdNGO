@@ -11,7 +11,7 @@ export default function Events() {
     title: "Food Drive",
     date: "2026-06-12",
     location: "Vellore",
-    image: "./public/hummingbird-hero.jpg",
+    image: "./public/test.jpg",
     description: "Distributed meals to over 180 families.",
     volunteers: 42,
     impact: "180+ Meals"
@@ -244,7 +244,7 @@ const upcomingFlights = [
             <span className="cont1">Changing lives</span>
             <p className="cont2">one flight at a time</p>
             <p className="cont3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Error qui similique neque incidunt, quisquam odit, commodi dolores rerum quia eos autem dolore aliquid ratione excepturi adipisci? Enim deserunt quisquam vero?</p>
-            <button>Join our Next Event</button>
+            <button className="hero-join">Join our Next Event</button>
           </div>
           <div className="HeroContent">
             <div className="content">
@@ -284,19 +284,18 @@ const upcomingFlights = [
 
           <div className={`event-carousel ${showAll ? "expanded" : ""}`}>
      
-     
-     
       <div className="events-grid">
         {currentEvents.map(event => (
           <div key={event.id} className="event-card">
-            <div className="event-image">
-              <span>{event.image}</span>
-            </div>
-            <div className="event-details">
-              <h3 className="event-title">{event.title}</h3>
-              <p className="event-date">{event.date}</p>
-              <p className="event-description">{event.description}</p>
-              <button className="event-button">Register Now</button>
+            <div className="holder">
+              <div className="event-image">
+                <img src={event.image} alt={event.title} />
+              </div>
+              <div className="event-details">
+                <h3 className="event-title">{event.title}</h3>
+                <p className="event-date">{event.date}</p>
+                <p className="event-description">{event.description}</p>
+              </div>
             </div>
           </div>
         ))}

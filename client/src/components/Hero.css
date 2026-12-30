@@ -63,8 +63,7 @@
 
 .btn-primary-flight {
   font-family: var(--font-highlight);
-  background: linear-gradient(135deg, #00c4df, #0284c7);
-  color: #ffffff;
+  color: var(--color-button-text);
   font-size: 1rem;
   font-weight: 700;
   padding: 14px 32px;
@@ -73,28 +72,27 @@
   align-items: center;
   gap: 10px;
   transition: all 0.3s ease;
-  box-shadow: 0 10px 25px rgba(0, 196, 223, 0.3);
 }
 
 .btn-primary-flight:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 30px rgba(0, 196, 223, 0.4);
 }
 
 .btn-secondary-report {
   font-family: var(--font-highlight);
-  background: transparent;
+  background: var(--color-secondary);
   color: var(--text-muted);
   font-size: 0.95rem;
   font-weight: 600;
   padding: 14px 24px;
   border-radius: var(--radius-full);
   transition: all 0.2s ease;
-  border: 1px solid transparent;
+  border: 2px solid var(--color-primary);
 }
 
 .btn-secondary-report:hover {
   color: var(--text-main);
+  transform: translateY(-2px);
   background-color: rgba(0, 0, 0, 0.03);
 }
 
@@ -105,7 +103,7 @@
 }
 
 .hero-card {
-  background: #ffffff;
+  background: var(--color-secondary);
   border-radius: var(--radius-lg);
   padding: 24px;
   box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);

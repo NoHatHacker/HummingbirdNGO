@@ -58,8 +58,6 @@ function Team() {
           </p>
         </div>
 
-        <TeamOrgChart />
-
         {/* Strategic Visionaries */}
         <div className="team-sec">
           <div className="team-section-row">

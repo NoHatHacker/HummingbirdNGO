@@ -114,8 +114,8 @@ export default function JoinButton () {
                    onChange={handleInputChange}
                    disabled={loading}
                />
-
-               <span className={styles.branchTitle}>Role / Branch *</span>
+               <span className={styles.branchTitle}>Role / Branch *</span>  
+            <div className={styles.branch}>
                <label className={styles.RND}>
                     <input
                         type="radio"
@@ -164,8 +164,10 @@ export default function JoinButton () {
                     />
                     <div className={styles.text}>Campus Ambassador</div>
                </label>
+            </div>
 
                <span className={styles.RegionTitle}>Preferred Regional Circle *</span>
+            <div className={styles.region}>
                <label className={styles.Guwahati}>
                     <input
                         type="radio"
@@ -202,6 +204,7 @@ export default function JoinButton () {
                     />
                     <div className={styles.text}>Barpeta Road</div>
                </label>
+            </div>
 
                <button
                    className={styles.submitBtn}

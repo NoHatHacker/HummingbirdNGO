@@ -22,7 +22,7 @@
   align-items: center;
   gap: 10px;
   font-size: 1.35rem;
-  font-weight: 800;
+  font-weight: 600;
   color: var(--text-main);
   letter-spacing: -0.02em;
 }
@@ -126,6 +126,24 @@
 
 .btn-donate:hover {
   background-color: #1a2e46;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(11, 23, 39, 0.25);
+}
+
+.btn-join {
+  background: var(--color-secondary);
+  border: 2px solid var(--color-primary);
+  color: #1a2e46;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: var(--radius-full);
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(11, 23, 39, 0.15);
+}
+
+.btn-join:hover {
+  background: white;
   transform: translateY(-1px);
   box-shadow: 0 6px 16px rgba(11, 23, 39, 0.25);
 }

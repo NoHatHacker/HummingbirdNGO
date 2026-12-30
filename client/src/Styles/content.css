@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
 
 :root {
 
@@ -5,11 +6,11 @@
      TYPOGRAPHY
   ========================= */
 
-  --font-title: 'Poppins', sans-serif;
+  --font-title: 'Manrope', sans-serif;
   --font-primary: 'DM-Sans', sans-serif;
-  --font-secondary: 'Poppins', sans-serif;
-  --font-highlight: 'Poppins', sans-serif;
-  --font-body: 'Poppins', sans-serif;
+  --font-secondary: 'DM-Sans', sans-serif;
+  --font-highlight: 'Manrope', sans-serif;
+  --font-body: 'DM-Sans', sans-serif;
   
 
   /* Font sizes */
@@ -21,6 +22,19 @@
   --text-2xl: 1.5rem;
   --text-3xl: 2rem;
   --text-4xl: 2.5rem;
+
+  /* colours */
+  --color-primary: #285aa6;
+  --color-secondary: #eaf1fa;
+  --color-accent: #e9ad55;
+  --color-background: #f5f8fc;
+  --color-surface: #FFFFFF;
+  --color-text-primary: #25364b;
+  --color-text-secondary: #64748b;
+  --color-border: #e2e8f0;
+  --color-button: linear-gradient(110deg, #3975c5, #285aa6);
+  --color-button-hover: linear-gradient(110deg, #285aa6, #3975c5);;
+  --color-button-text: #ffffff;
 
   /* Font weights */
   --weight-regular: 400;
