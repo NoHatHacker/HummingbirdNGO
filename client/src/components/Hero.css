@@ -11,6 +11,7 @@
 }
 
 .hero-left {
+  width: 40vw;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -100,6 +101,7 @@
 .hero-right {
   display: flex;
   justify-content: center;
+  width: 50vw;
 }
 
 .hero-card {
@@ -109,7 +111,7 @@
   box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
   border: 1px solid var(--border-color);
   width: 100%;
-  max-width: 460px;
+  max-width: 500px;
   transition: transform 0.3s ease;
 }
 
@@ -219,4 +221,16 @@
 
 .hero-card:hover .stat-bottom{
   transform:translateY(8px);
+}
+
+@media (max-width: 768px) {
+  .hero-card{
+    width:90vw;
+    aspect-ratio:1/1;
+  }
+  .hero-left{
+    width:90vw;
+    aspect-ratio:1/1;
+  }
+  
 }

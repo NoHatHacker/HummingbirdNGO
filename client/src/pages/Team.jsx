@@ -68,7 +68,6 @@ function Team() {
                 innovation.
               </p>
             </div>
-            <span className="team-sec-badge">Executive Leadership</span>
           </div>
 
           <div className="visionaries-grid">
