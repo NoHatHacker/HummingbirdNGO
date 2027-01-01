@@ -28,9 +28,8 @@
 }
 
 .logo-icon {
-  width: 28px;
-  height: 28px;
-  background: linear-gradient(135deg, #00c4df, #2563eb);
+  width: 35px;
+  height: 35px;
   border-radius: 8px;
   display: flex;
   align-items: center;
@@ -38,6 +37,12 @@
   color: #ffffff;
   font-size: 14px;
 }
+  .logo-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+  }
 
 .navbar-links {
   display: flex;
@@ -116,9 +121,9 @@
 .btn-donate {
   background-color: var(--text-main);
   color: #ffffff;
-  font-size: 0.88rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  padding: 10px 22px;
+  padding: 6px 12px;
   border-radius: var(--radius-full);
   transition: all 0.2s ease;
   box-shadow: 0 4px 12px rgba(11, 23, 39, 0.15);
@@ -134,9 +139,9 @@
   background: var(--color-secondary);
   border: 2px solid var(--color-primary);
   color: #1a2e46;
-  font-size: 0.88rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  padding: 10px 22px;
+  padding: 6px 12px;
   border-radius: var(--radius-full);
   transition: all 0.2s ease;
   box-shadow: 0 4px 12px rgba(11, 23, 39, 0.15);

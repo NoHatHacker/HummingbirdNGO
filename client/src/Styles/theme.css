@@ -85,9 +85,10 @@ body::before {
 
     position: fixed;
     top: -50px;
+    right: 5%;
 
-    width: 1000px;
-    height: 1000px;
+    width: 50vw;
+    height: 50vw;
 
     background-image: url("/back.png");
     background-repeat: no-repeat;

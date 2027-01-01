@@ -286,13 +286,13 @@
   top: 85%;
   left: 40%;
   height: 8%;
-  width: 20%;
   background-color: #003fdf;
   border: #022c96 1px solid;
   cursor: pointer;
   color: white;
-  border-radius: 12px;
+  border-radius: 25px;
   font-size: 1.2rem;
+  padding: 10px 15px;
 }
   .submitBtn:active{
     background-color: #0032b0;

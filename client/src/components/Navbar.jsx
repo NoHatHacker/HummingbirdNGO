@@ -6,7 +6,7 @@ function Navbar() {
     <header className="navbar-header">
       <div className="container navbar-container">
         <Link to="/" className="navbar-logo">
-          <span className="logo-icon">⚡</span>
+          <span className="logo-icon"><img src="/logo.png" alt="Logo" /></span>
           <span>Hummingbird NGO</span>
         </Link>
 
